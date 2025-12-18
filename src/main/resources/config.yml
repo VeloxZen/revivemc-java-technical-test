@@ -1,0 +1,8 @@
+scoreboard:
+  title: "§cJava4Life <3"
+  lines:
+    - "§7Pseudo:"
+    - "§b%player%"
+    - "§1"
+    - "§aKills: §f%kills%"
+    - "§cSanté: §f%health%"

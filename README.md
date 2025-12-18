@@ -39,18 +39,18 @@ Ce test est **court** mais suffisamment révélateur pour comprendre votre appro
 
 ## ✅ Critères de réussite
 
-- Un scoreboard s’affiche à chaque connexion d’un joueur.
-- Le scoreboard est **mis à jour automatiquement** (PV, kills).
+- Un scoreboard s’affiche à chaque connexion d’un joueur. 
+- Le scoreboard est **mis à jour automatiquement** (PV, kills). 
 - Le code est **proprement structuré** : pas de tout dans une seule classe.
 - Bonne gestion des **listeners**, **runnables**, et **ressources mémoire**.
 - Vous ne devez **pas provoquer de lag** sur le serveur (attention aux tâches mal gérées !).
 
 ## 🧠 Bonus (facultatif)
 
-- Ajout de configuration (ex : YAML pour les titres du scoreboard)
-- Mise en cache ou optimisation des accès pour améliorer les performances
-- Multilingue
-- Support de reload sans bug
+- Ajout de configuration (ex : YAML pour les titres du scoreboard) ✅
+- Mise en cache ou optimisation des accès pour améliorer les performances ✅
+- Multilingue ✅
+- Support de reload sans bug ✅
 
 ## 🚫 Ce que vous ne devez pas faire
 
